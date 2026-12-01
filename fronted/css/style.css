@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1b4b, #312e81, #0f766e);
+    background-attachment: fixed;
+}
+
+#tarjeta {
+    border: 1px solid rgb(178, 178, 178);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    background-color: rgb(20 27 49);
+    color: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px #00000066;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.formulario input,
+select {
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    margin: 5px 0;
+    padding: 0 10px;
+    font-size: 1rem;
+}
+
+.formulario input:focus,
+select:focus {
+    outline: 2px solid rgb(47 207 150);
+}
+
+label {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #aeb4cc;
+}
+
+#guardar {
+    background-color: rgb(47 207 150);
+    border: none;
+    color: #0b1a14;
+    font-weight: 600;
+    height: 36px;
+    border-radius: 6px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+#guardar:hover {
+    background-color: rgb(37 181 131);
+}
+
+hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #ffffff30;
+    margin: 20px 0;
+}
+
+/* movimientos */
+.movimientos {
+    width: 100%;
+}
+
+.movimiento {
+    padding: 12px 0;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.movimiento span:first-child {
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.movimiento span:last-child {
+    color: #aeb4cc;
+}
+
+.acciones {
+    margin-top: 8px;
+}
+
+.acciones button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px 12px;
+    margin-right: 6px;
+    background: #3b4468;
+    color: white;
+    cursor: pointer;
+}
+
+.acciones button:last-child {
+    background: #d9534f;
+}
+
+h1, h3 {
+    text-align: center;
+}
