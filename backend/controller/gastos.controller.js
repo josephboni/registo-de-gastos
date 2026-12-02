@@ -8,7 +8,7 @@ class GastosController{
             response.json({ datos })
         } catch (error) {
             console.error(error)
-            response.status(500).json({ error: error.message })
+            response.status(500).json({ error: error.code || error.message || String(error) })
         }
     }
 
@@ -18,7 +18,7 @@ class GastosController{
             response.json({ datos })
         } catch (error) {
             console.error(error)
-            response.status(500).json({ error: error.message })
+            response.status(500).json({ error: error.code || error.message || String(error) })
         }
     }
 }
