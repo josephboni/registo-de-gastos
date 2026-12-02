@@ -1,5 +1,18 @@
 {
   "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}
+
+{
+  "scripts": {
+    "start": "node config/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
     "mysql2": "^3.24.6"
   }
 }
