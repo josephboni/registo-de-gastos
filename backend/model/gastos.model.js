@@ -1,20 +1,10 @@
-const database = require('../config/conexion-db');
+const categoria = document.getElementById('cat')
+const gastos = document.getElementById('gastos')
 
-class GastosModel {
-
-    static async obtenerGastos() {
-        const [filas] = await database.query(`
-            SELECT m.id, m.monto, m.fecha, c.nombre AS categoria, c.tipo
-            FROM movimientos m
-            JOIN categorias c ON m.id_categoria = c.id
-        `);
-        return filas;
+fetch('http://localhost:3000/api/categorias')
+  .then(respuesta => respuesta.json())
+  .then(data => {
+    for (let i = 0; i < data.datos.length; i++) {
+      categoria.innerHTML += `<option value="${data.datos[i].id}">${data.datos[i].nombre}</option>`
     }
-
-    static async obtenerCategorias() {
-        const [filas] = await database.query("SELECT * FROM categorias");
-        return filas;
-    }
-}
-
-module.exports = GastosModel;
+  })
